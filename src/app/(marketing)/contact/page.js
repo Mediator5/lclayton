@@ -393,7 +393,7 @@ function ContactMain() {
               <div className="relative z-10">
                 <p className="font-body text-gold text-xs uppercase tracking-widest font-bold mb-4">Prefer to call?</p>
                 <p className="font-heading text-white text-sm font-bold mb-4">Latravia Clayton, CFP&reg;</p>
-                <a href="tel:+13015639700"
+                <a href="tel:+18003349809"
                   className="flex items-center gap-2.5 text-slate-200 hover:text-gold transition-colors duration-200 mb-2">
                   <span className="text-gold"><PhoneIcon /></span>
                   <span className="font-body text-sm">800-334-9809</span>
