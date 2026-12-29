@@ -425,7 +425,7 @@ export default function Header() {
 
                         {/* Contact strip */}
                         <div className="flex flex-col gap-2 py-3 border-b border-slate-100 mb-2">
-                            <a href="tel:+18001234567" className="flex items-center gap-2 text-sm text-slate-500">
+                            <a href="tel:+18003349809" className="flex items-center gap-2 text-sm text-slate-500">
                                 <PhoneIcon /> 800-334-9809
                             </a>
                             <a href="mailto:contact@lclaytonservicesinc.com" className="flex items-center gap-2 text-sm text-slate-500">
