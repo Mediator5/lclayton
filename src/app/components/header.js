@@ -316,7 +316,7 @@ export default function Header() {
                         {/* Contact + login */}
                         <div className="flex items-center gap-5">
                             <a
-                                href="tel:+18001234567"
+                                href="tel:+18003349809"
                                 className="hidden sm:flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors duration-150"
                             >
                                 <PhoneIcon />
